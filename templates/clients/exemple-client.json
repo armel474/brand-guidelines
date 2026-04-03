@@ -1,0 +1,22 @@
+{
+  "client": "Nom du client",
+  "colors": {
+    "primary": "#1A1A2E",
+    "secondary": "#16213E",
+    "accent": "#E94560",
+    "light": "#F5F5F5",
+    "dark": "#0F3460",
+    "mid": "#A8A8B3"
+  },
+  "typography": {
+    "heading_font": "Poppins",
+    "body_font": "Lora",
+    "heading_fallback": "Arial",
+    "body_fallback": "Georgia"
+  },
+  "logo": {
+    "path": "",
+    "width_cm": 4.0,
+    "position": "top-right"
+  }
+}
