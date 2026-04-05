@@ -1,0 +1,20 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "brand-guidelines",
+  "description": "Skill IA : gestion des chartes graphiques clients DigiHunt — application sur PPTX, HTML/CSS et livrables web",
+  "owner": {
+    "name": "Armel Junior",
+    "email": "armel474@github.com"
+  },
+  "plugins": [
+    {
+      "name": "brand-guidelines",
+      "description": "Skill IA : gestion des chartes graphiques clients DigiHunt — application sur PPTX, HTML/CSS et livrables web",
+      "author": {
+        "name": "Armel Junior — DigiHunt"
+      },
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
